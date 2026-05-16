@@ -1,0 +1,16 @@
+fastapi 
+uvicorn 
+langchain 
+langgraph 
+openai 
+qdrant-client 
+sentence-transformers 
+pypdf 
+python-dotenv 
+tiktoken 
+rank-bm25 
+FlagEmbedding 
+redis 
+sqlalchemy 
+psycopg2-binary 
+python-multipart
